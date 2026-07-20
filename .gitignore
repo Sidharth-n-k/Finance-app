@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Streamlit config/cache
+.streamlit/
+
+# Sensitive data / your CSV transaction files
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
